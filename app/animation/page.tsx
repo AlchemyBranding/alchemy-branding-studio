@@ -156,9 +156,9 @@ const welshWork = [
   },
 ];
 
-// Short FAQ (brief item 7). The explainer-cost question waits for its blog
-// post (due 1 Dec 2026); add it then, linking to the post.
-const faqs: { q: string; a: string }[] = [
+// Short FAQ (brief item 7). The explainer-cost question was added on 2 Dec 2026,
+// once its blog post was live, and links to it.
+const faqs: { q: string; a: string; link?: { href: string; label: string } }[] = [
   {
     q: "Where are you based?",
     a: "Abergavenny, working across Cardiff, South Wales and the UK.",
@@ -166,6 +166,11 @@ const faqs: { q: string; a: string }[] = [
   {
     q: "Do you make Welsh-language animation?",
     a: "Yes. We've made bilingual films for Age Cymru, Hafan Cymru and the Bumblebee Conservation Trust.",
+  },
+  {
+    q: "How much does an explainer video cost?",
+    a: "Most UK businesses spend £3,000 to £10,000 on a custom 60-second animated explainer. Templates start at around £99, and 3D work can run past £20,000. We quote in stages after a free Clarity Call.",
+    link: { href: "/explainer-video-cost-uk", label: "See the full UK price guide." },
   },
 ];
 
@@ -611,6 +616,7 @@ export default async function AnimationPage() {
                 </dt>
                 <dd className="mt-3 max-w-3xl text-[1rem] leading-[1.7] text-dawn/70">
                   {f.a}
+                  {f.link ? (<>{" "}<Link href={f.link.href} className={inlineLink}>{f.link.label}</Link></>) : null}
                 </dd>
               </div>
             ))}
