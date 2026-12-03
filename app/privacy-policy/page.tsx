@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
     <LegalLayout
       eyebrow="Legal"
       title="Privacy Policy"
-      lastUpdated="3 November 2026"
+      lastUpdated="3 December 2026"
     >
       <p>
         This policy explains how Alchemy Branding Studio (&ldquo;Alchemy&rdquo;,
@@ -54,8 +54,10 @@ export default function PrivacyPolicyPage() {
           in a cookieless, privacy-preserving state. If you accept, Google
           Analytics 4 and Google Ads conversion measurement run. We also honour{" "}
           <strong>Global Privacy Control (GPC)</strong> browser signals as an
-          opt-out. See our{" "}
-          <Link href="/cookie-policy">Cookie Policy</Link> for the detail.
+          opt-out if you haven&apos;t made a choice yet. If you have already
+          pressed &ldquo;Accept&rdquo;, your choice stays in place until you
+          change it. See our <Link href="/cookie-policy">Cookie Policy</Link>{" "}
+          for the detail.
         </li>
       </ul>
 
