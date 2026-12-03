@@ -19,7 +19,7 @@ export default function CookiePolicyPage() {
     <LegalLayout
       eyebrow="Legal"
       title="Cookie Policy"
-      lastUpdated="30 October 2026"
+      lastUpdated="3 December 2026"
     >
       <p>
         This page explains what cookies and similar storage we use on{" "}
@@ -70,10 +70,11 @@ export default function CookiePolicyPage() {
         Google Tag Manager loads on every page to manage your consent choice,
         but it sets no cookies of its own. The analytics and advertising cookies
         below are only set <em>after</em> you press &ldquo;Accept&rdquo;. Before
-        that, Google Consent Mode keeps measurement cookieless. If you decline
-        &mdash; or if your browser sends a{" "}
-        <strong>Global Privacy Control (GPC)</strong> signal, which we honour as
-        an opt-out &mdash; none of these cookies are set.
+        that, Google Consent Mode keeps measurement cookieless. If you decline,
+        none of these cookies are set. If your browser sends a{" "}
+        <strong>Global Privacy Control (GPC)</strong> signal and you haven&apos;t
+        made a choice yet, we treat it as a decline. If you have already pressed
+        &ldquo;Accept&rdquo;, your choice stays in place until you change it.
       </p>
       <table>
         <thead>
