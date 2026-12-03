@@ -145,6 +145,10 @@ export default function CookiePolicyPage() {
           that opts you out across every site that uses GA.
         </li>
       </ul>
+      <p>
+        We honour Global Privacy Control (GPC) signals from your browser as a
+        request to decline non-essential cookies.
+      </p>
 
       <h2>Get in touch</h2>
       <p>

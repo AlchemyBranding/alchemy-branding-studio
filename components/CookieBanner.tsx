@@ -138,14 +138,20 @@ export default function CookieBanner() {
           .
         </p>
         <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-end sm:gap-4">
-          <button
+          <Button
             type="button"
+            variant="secondary"
+            className="border-dawn/60! sm:flex-1"
             onClick={() => persist("declined")}
-            className="px-2 py-2 text-[0.9rem] text-dawn/65 transition-colors duration-200 hover:text-dawn"
           >
             Decline
-          </button>
-          <Button variant="primary" onClick={() => persist("accepted")}>
+          </Button>
+          {/* Transparent border keeps this the same height as Decline. */}
+          <Button
+            variant="primary"
+            className="border border-transparent sm:flex-1"
+            onClick={() => persist("accepted")}
+          >
             Accept cookies
           </Button>
         </div>
