@@ -68,6 +68,7 @@ export const reservedSlugs = new Set<string>([
   "projects",
   "privacy-policy",
   "cookie-policy",
+  "environmental-policy",
   "sitemap.xml",
   "robots.txt",
   "favicon.ico",

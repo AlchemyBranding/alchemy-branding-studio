@@ -205,15 +205,19 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-20 pt-10 border-t border-dusk-80 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-[0.8rem] text-dawn/65">
           <p>© {new Date().getFullYear()} Alchemy Branding Studio. All rights reserved.</p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 [&>*]:whitespace-nowrap">
             <Link href="/privacy-policy" className="hover:text-dragon-fire transition-colors duration-200">
               Privacy Policy
             </Link>
-            <span aria-hidden="true">|</span>
+            <span aria-hidden="true" className="hidden sm:inline">|</span>
             <Link href="/cookie-policy" className="hover:text-dragon-fire transition-colors duration-200">
               Cookie Policy
             </Link>
-            <span aria-hidden="true">|</span>
+            <span aria-hidden="true" className="hidden sm:inline">|</span>
+            <Link href="/environmental-policy" className="hover:text-dragon-fire transition-colors duration-200">
+              Environmental Policy
+            </Link>
+            <span aria-hidden="true" className="hidden sm:inline">|</span>
             <CookieSettingsLink />
           </div>
           <p>Design &amp; animation by Alchemy</p>
