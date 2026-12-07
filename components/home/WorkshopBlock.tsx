@@ -1,12 +1,20 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import Button from "@/components/Button";
 import Reveal from "@/components/motion/Reveal";
 
-const capabilities = [
+const capabilities: { title: string; body: string; href?: string }[] = [
   {
     title: "Branding and identity",
     body: "A look and voice that match the quality of your work.",
+  },
+  // Added 7 Dec 2026 with /rebranding-agency. The only linked item: the brief
+  // for that page asked for a link from this list.
+  {
+    title: "Rebranding",
+    body: "For businesses that have outgrown their brand.",
+    href: "/rebranding-agency",
   },
   {
     title: "Websites",
@@ -100,7 +108,16 @@ export default function WorkshopBlock() {
                     />
                     <div>
                       <p className="text-[1rem] font-bold text-dawn">
-                        {c.title}
+                        {c.href ? (
+                          <Link
+                            href={c.href}
+                            className="underline decoration-dragon-fire decoration-2 underline-offset-4 hover:text-dragon-fire transition-colors"
+                          >
+                            {c.title}
+                          </Link>
+                        ) : (
+                          c.title
+                        )}
                       </p>
                       <p className="mt-1 text-[0.875rem] leading-[1.55] text-dawn/65">
                         {c.body}

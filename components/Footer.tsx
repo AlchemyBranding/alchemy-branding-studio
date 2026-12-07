@@ -41,7 +41,7 @@ const labelStyle =
 const footerNavLinks = navLinks;
 
 /**
- * The four service pages. None of them is in the header, so before this the
+ * The five service pages. None of them is in the header, so before this the
  * only route to three of them was the /services hub or a link inside a case
  * study. Listing them here gives every page on the site a direct path to the
  * commercial pages.
@@ -52,6 +52,7 @@ const footerNavLinks = navLinks;
 const servicePageLinks = [
   { label: "Brand strategy workshop", href: "/brand-strategy-workshop" },
   { label: "Brand identity", href: "/brand-identity" },
+  { label: "Rebranding", href: "/rebranding-agency" },
   { label: "Websites", href: "/website-design" },
   { label: "Animation & motion", href: "/animation" },
 ];

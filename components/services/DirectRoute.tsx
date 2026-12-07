@@ -19,7 +19,8 @@ import { bookingHref } from "@/lib/site";
  * it equal visual weight, the page becomes a menu and the positioning goes
  * with it. Don't.
  *
- * The list is four, not nine. Dave named nine things sold standalone; five are
+ * The list was four, not nine (five since 7 Dec 2026, when /rebranding-agency
+ * was added, the page behind "a rebrand the board signed off months ago"). Dave named nine things sold standalone; five are
  * not here on purpose. Social media marketing, report design, content
  * marketing and marketing strategy have no page to land on (social media
  * marketing 301s back to /services, so linking it would loop). Brand strategy
@@ -35,6 +36,7 @@ import { bookingHref } from "@/lib/site";
 const standalone = [
   { title: "Animation and motion", href: "/animation" },
   { title: "Brand identity", href: "/brand-identity" },
+  { title: "Rebranding", href: "/rebranding-agency" },
   { title: "Website design", href: "/website-design" },
   { title: "Sales and proposal design", href: "/custom-proposal-design" },
 ];

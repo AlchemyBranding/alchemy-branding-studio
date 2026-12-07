@@ -440,8 +440,14 @@ export default async function BrandIdentityPage() {
             >
               difference between brand identity and brand image
             </Link>{" "}
-            is worth understanding first, because it decides what a rebrand can
-            and cannot fix.{" "}
+            is worth understanding first, because it decides what{" "}
+            <Link
+              href="/rebranding-agency"
+              className="text-dragon-fire underline underline-offset-4 hover:text-fire-60 transition-colors"
+            >
+              a rebrand
+            </Link>{" "}
+            can and cannot fix.{" "}
             <Link
               href="/5-reasons-brand-identity-guidelines-are-so-important-for-brands"
               className="text-dragon-fire underline underline-offset-4 hover:text-fire-60 transition-colors"

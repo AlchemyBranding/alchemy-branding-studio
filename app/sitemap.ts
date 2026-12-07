@@ -55,6 +55,7 @@ const STATIC_ROUTES: ReadonlyArray<{ path: string; priority: number }> = [
   { path: "/website-design", priority: 0.8 },
   { path: "/brand-identity", priority: 0.8 },
   { path: "/animation", priority: 0.7 },
+  { path: "/rebranding-agency", priority: 0.8 },
   { path: "/branding-services-cardiff", priority: 0.7 },
   { path: "/cookie-policy", priority: 0.7 },
   { path: "/environmental-policy", priority: 0.7 },

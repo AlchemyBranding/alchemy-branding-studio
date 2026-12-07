@@ -527,7 +527,14 @@ export default async function BrandStrategyWorkshopPage() {
           <p className="mt-10 max-w-3xl text-[1.0625rem] leading-[1.75] text-dawn/70">
             Most brand projects stop at the guidelines. This one ends with a
             recommendation for what happens next, based on what your business
-            actually needs. It might be a rebrand. It might be content. It might
+            actually needs. It might be{" "}
+            <Link
+              href="/rebranding-agency"
+              className="text-dragon-fire underline underline-offset-4 hover:text-fire-60 transition-colors"
+            >
+              a rebrand
+            </Link>
+            . It might be content. It might
             be guidance as your team grows. You don&apos;t commit to anything
             beyond the workshop until you&apos;ve seen the strategy.
           </p>
