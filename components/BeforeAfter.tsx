@@ -23,9 +23,6 @@ import { useId, useState, type CSSProperties } from "react";
  *
  * Both images are lazy-loaded (next/image's default). Do not pass `priority`
  * unless the comparison is the first thing on the page.
- *
- * Not to be confused with components/motion/BeforeAfter.tsx, an older
- * hover-swap that nothing uses.
  */
 type Side = {
   src: string;
