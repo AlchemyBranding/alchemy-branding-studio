@@ -10,6 +10,7 @@ import StaggeredList from "@/components/motion/StaggeredList";
 import WorkGrid from "@/components/home/WorkGrid";
 import { getPageMetadata } from "@/lib/seo";
 import { bookingHref, siteConfig } from "@/lib/site";
+import { GOOGLE_REVIEWS_URL, workshopReviews as reviews } from "@/lib/workshop-reviews";
 import { safeFetch } from "@/sanity/lib/fetch";
 import {
   caseStudiesBySlugsQuery,
@@ -62,13 +63,6 @@ const WORKSHOP_PRICE_MIN_GBP = 2000;
 const WORKSHOP_PRICE_MAX_GBP = 5000;
 const gbp = (n: number) => `£${n.toLocaleString("en-GB")}`;
 const WORKSHOP_PRICE_DISPLAY = `${gbp(WORKSHOP_PRICE_MIN_GBP)} to ${gbp(WORKSHOP_PRICE_MAX_GBP)}`;
-
-/**
- * Where "Read all our Google reviews" points: the Google Maps share link for
- * the Alchemy Branding Studio Business Profile (from Dave, 12 Oct 2026).
- */
-const GOOGLE_REVIEWS_URL =
-  "https://maps.app.goo.gl/vrUkJdjPqChccic47";
 
 /**
  * Service and Offer, following the JSON-LD pattern already used for Article,
@@ -181,29 +175,6 @@ const afterOptions = [
     title: "We deliver it.",
     detail:
       "Alchemy builds and runs it: identity, website, content, social, animation.",
-  },
-];
-
-/**
- * Google reviews approved for this page (08-proof.md section 4). Words exactly
- * as approved in 01-workshop-page.md, names as on Google, company only where
- * the reviewer named it. Lee Horton's quote joins two passages of his review.
- */
-const reviews = [
-  {
-    quote:
-      "From the very first branding workshop, I felt truly seen and heard. They helped me articulate thoughts and feelings I'd been struggling to put into words, which was such an amazing breakthrough.",
-    name: "Yasmin Neves",
-  },
-  {
-    quote:
-      "We weren't looking for 'just a logo' or a marketing exercise. Jess took the time to truly understand our business, our culture, our values and our long-term vision before putting pen to paper. They deliver insight, strategy, creativity and a genuine partnership.",
-    name: "Lee Horton, Athena Security Solutions",
-  },
-  {
-    quote:
-      "From the first step to the last, they asked brilliant questions and listened intently to the answers. What they built for me works better than I could have imagined.",
-    name: "Gareth Thomas",
   },
 ];
 
@@ -560,6 +531,21 @@ export default async function BrandStrategyWorkshopPage() {
             ))}
           </StaggeredList>
           <div className="mt-12 max-w-3xl space-y-6 text-[1.0625rem] leading-[1.75] text-dawn/70">
+            {/* 10 Dec 2026: link in to /brand-strategy-consultant (brief
+                2026-12-10, part B4). Option 02 is that page's service. */}
+            <p>
+              <strong className="font-bold text-dawn">
+                Need ongoing support?
+              </strong>{" "}
+              Jess can stay on after the workshop as your{" "}
+              <Link
+                href="/brand-strategy-consultant"
+                className="text-dragon-fire underline underline-offset-4 hover:text-fire-60 transition-colors"
+              >
+                brand strategy consultant
+              </Link>
+              .
+            </p>
             <p>
               Where we deliver it, you&apos;ll see progress within six weeks of
               signing off the next step: everyone in the business clear on the

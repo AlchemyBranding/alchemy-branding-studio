@@ -64,6 +64,7 @@ export const reservedSlugs = new Set<string>([
   "website-design",
   "branding-services-cardiff",
   "rebranding-agency",
+  "brand-strategy-consultant",
   "motion",
   "portal",
   "projects",

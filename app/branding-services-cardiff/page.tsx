@@ -69,7 +69,9 @@ const workshopPoints: string[] = [
   "£2,000 to £5,000 plus VAT, priced on the size and complexity of your business.",
 ];
 
-type Faq = { q: string; a: string };
+// `link` turns a phrase already in the answer into a link on the page. The
+// FAQPage markup keeps the plain answer text.
+type Faq = { q: string; a: string; link?: { text: string; href: string } };
 
 const faqs: Faq[] = [
   {
@@ -79,6 +81,8 @@ const faqs: Faq[] = [
   {
     q: "What happens after the workshop?",
     a: "Your strategy arrives within 2 weeks. It ends with a recommendation: take it forward yourselves, have Jess guide your team, or have Alchemy deliver it.",
+    // 10 Dec 2026: the link in to /brand-strategy-consultant (brief part B4).
+    link: { text: "have Jess guide your team", href: "/brand-strategy-consultant" },
   },
   {
     q: "Do you only work in Cardiff?",
@@ -499,7 +503,17 @@ export default function BrandingCardiffPage() {
                   {f.q}
                 </dt>
                 <dd className="mt-3 max-w-3xl text-[1rem] leading-[1.7] text-dawn/70">
-                  {f.a}
+                  {f.link && f.a.includes(f.link.text) ? (
+                    <>
+                      {f.a.slice(0, f.a.indexOf(f.link.text))}
+                      <Link href={f.link.href} className={inlineLink}>
+                        {f.link.text}
+                      </Link>
+                      {f.a.slice(f.a.indexOf(f.link.text) + f.link.text.length)}
+                    </>
+                  ) : (
+                    f.a
+                  )}
                 </dd>
               </div>
             ))}

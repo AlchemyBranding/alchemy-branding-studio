@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import Button from "@/components/Button";
 import { ArrowDownIcon } from "@/components/icons";
 import { bookingHref } from "@/lib/site";
@@ -51,13 +53,22 @@ export default function Hero() {
         </h1>
 
         {/* Location line for local and AI search. Wording fixed in
-            alchemy-marketing-plan/15-ai-visibility.md section 3b. */}
+            alchemy-marketing-plan/15-ai-visibility.md section 3b. The link
+            (10 Dec 2026) is the homepage's in-text link to the Cardiff page,
+            which had no internal links. It goes on words already in the
+            line, because the wording itself is fixed. */}
         <p
           className="mt-6 max-w-2xl text-[1rem] leading-[1.6] text-dawn/75 animate-fade-up"
           style={{ animationDelay: "475ms" }}
         >
-          Brand strategy studio based in Abergavenny, working across Cardiff
-          and South Wales.
+          Brand strategy studio based in Abergavenny, working across{" "}
+          <Link
+            href="/branding-services-cardiff"
+            className="text-dawn underline decoration-dragon-fire underline-offset-4 hover:text-dragon-fire transition-colors duration-200"
+          >
+            Cardiff and South Wales
+          </Link>
+          .
         </p>
 
         <p

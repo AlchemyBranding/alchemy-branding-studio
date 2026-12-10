@@ -1,9 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
+import type { ReactNode } from "react";
 
 import Button from "@/components/Button";
 import { bookingHref } from "@/lib/site";
 
-const outcomes = [
+const outcomes: { title: string; body: ReactNode }[] = [
   {
     title: "Where the business is going",
     body: "Your growth goals for the next five to ten years, how you'll get there and how you win customers, so sales and marketing are set up to support it.",
@@ -22,7 +24,21 @@ const outcomes = [
   },
   {
     title: "A recommendation for what's next",
-    body: "You take it from here, Jess guides your team, or we deliver it. Sequenced and costed, so the next 6 to 12 months are clear.",
+    // "Jess guides your team" links to /brand-strategy-consultant, the page
+    // for that option (10 Dec 2026). Wording unchanged.
+    body: (
+      <>
+        You take it from here,{" "}
+        <Link
+          href="/brand-strategy-consultant"
+          className="text-dusk underline decoration-dragon-fire decoration-2 underline-offset-4 hover:decoration-dusk transition-colors"
+        >
+          Jess guides your team
+        </Link>
+        , or we deliver it. Sequenced and costed, so the next 6 to 12 months
+        are clear.
+      </>
+    ),
   },
 ];
 

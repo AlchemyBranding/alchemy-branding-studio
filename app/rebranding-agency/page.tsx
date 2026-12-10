@@ -222,6 +222,8 @@ const stages: {
   detail: string;
   href?: string;
   jess?: boolean;
+  /** Adds the "Need ongoing support?" line linking /brand-strategy-consultant. */
+  ongoing?: boolean;
 }[] = [
   {
     title: "Clarity Call.",
@@ -232,6 +234,7 @@ const stages: {
     detail: `One day with the people who run the business: positioning, audience, what you won't do, and voice. Your written strategy arrives within two weeks. ${WORKSHOP_PRICE_DISPLAY}.`,
     href: "/brand-strategy-workshop",
     jess: true,
+    ongoing: true,
   },
   {
     title: "Identity.",
@@ -696,6 +699,24 @@ export default function RebrandingAgencyPage() {
                     <p className="mt-3 max-w-3xl text-[1rem] leading-[1.65] text-dawn/65">
                       {stage.detail}
                     </p>
+                    {/* 10 Dec 2026: link in to /brand-strategy-consultant,
+                        after the workshop step (brief part B4). Same line as
+                        on /brand-strategy-workshop. */}
+                    {stage.ongoing ? (
+                      <p className="mt-3 max-w-3xl text-[1rem] leading-[1.65] text-dawn/65">
+                        <strong className="font-bold text-dawn">
+                          Need ongoing support?
+                        </strong>{" "}
+                        Jess can stay on after the workshop as your{" "}
+                        <Link
+                          href="/brand-strategy-consultant"
+                          className={linkOnDusk}
+                        >
+                          brand strategy consultant
+                        </Link>
+                        .
+                      </p>
+                    ) : null}
                   </div>
                   {stage.jess ? (
                     <Image
