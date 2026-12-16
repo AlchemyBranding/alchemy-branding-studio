@@ -8,15 +8,20 @@ import { client } from "@/sanity/lib/client";
  * the last deploy never appeared. Verified 10 Aug 2026: the 28 July post and
  * seven case studies were live but missing from /sitemap.xml.
  *
- * The route is revalidated on publish by app/api/revalidate/route.ts. The
- * window below is a backstop in case a webhook delivery is missed.
+ * It renders on every request (see `dynamic` below), so a publish shows up
+ * at once without relying on the webhook.
  *
  * Queries, route prefixes, priorities and changefreq values are reproduced
  * exactly from the old next-sitemap.config.js. The site has earned search
  * equity that we are deliberately preserving, so the only intended difference
  * in output is that stale entries are gone and new ones appear.
  */
-export const revalidate = 3600;
+// Rendered on every request. On 16 Dec 2026 the live sitemap was still the
+// copy built at the 10 Dec deploy: neither the hourly revalidate nor the
+// publish webhook's revalidatePath("/sitemap.xml") had refreshed it, so the
+// 11 Dec post was missing. Crawlers fetch this rarely and it is two small
+// Sanity queries, so rendering it fresh each time costs nothing that matters.
+export const dynamic = "force-dynamic";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://alchemybranding.studio";
